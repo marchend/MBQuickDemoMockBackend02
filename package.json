@@ -1,0 +1,18 @@
+{
+  "name": "mbquickdemo-mock-backend02",
+  "version": "0.1.0",
+  "description": "Mock Backend for Acme Bank's MockBankingQuickDemo02 steering-committee slice.",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node bin/server.js",
+    "test": "jest"
+  },
+  "license": "UNLICENSED",
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0"
+  }
+}
